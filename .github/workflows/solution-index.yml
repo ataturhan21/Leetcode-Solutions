@@ -36,3 +36,14 @@ jobs:
         run: python -m unittest discover -s tests -v
       - name: Check generated indexes match the solution tree
         run: python scripts/build_index.py --check
+
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: pipx install uv
+      - name: 1-command start
+        run: ./start.sh

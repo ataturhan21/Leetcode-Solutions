@@ -1,0 +1,5 @@
+title: LeetCode Solutions
+description: 589 Python solutions checked against the examples in their problem descriptions
+theme: jekyll-theme-midnight
+exclude:
+  - solutions-*.md
